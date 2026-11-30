@@ -32,7 +32,7 @@ chrono = { version = "0.4.45", default-features = false, features = ["clock"] }
 # bundled roots, no native-tls / OpenSSL; no gzip so that body caps count wire bytes.
 ureq = { version = "=3.5.2", default-features = false, features = ["rustls"] }
 semver = "=1.0.28"
-sha2 = "=0.11.1"
+sha2 = "=0.11.2"
 hex = "=0.4.3"
 
 [build-dependencies]
